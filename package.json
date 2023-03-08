@@ -4,9 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-
-   "start": "node app1.js",
-   "dev": "nodemon app1.js"
+    "start": "node init && node app1.js",
+    "dev": "node init && nodemon app1.js"
   },
   "keywords": [],
   "author": "",
